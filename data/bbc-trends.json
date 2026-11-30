@@ -1,14 +1,30 @@
 {
-  "updated": "2026-11-29T18:51:55.126Z",
+  "updated": "2026-11-30T01:17:20.614Z",
   "channel": {
     "title": "BBC Chinese",
     "description": "BBC Chinese - BBC News , 中文 - 主頁",
     "link": "https://www.bbc.com/zhongwen/trad",
-    "lastBuildDate": "2026-11-29T18:51:42.000Z",
+    "lastBuildDate": "2026-11-30T01:17:10.000Z",
     "language": "zh-hant",
     "copyright": "英國廣播公司 版權所有 "
   },
   "trends": [
+    {
+      "title": "「他們只是不停地殺戮」：菲前總統杜特爾特庭審重揭其暴力禁毒戰爭記憶",
+      "description": "它為羅德里戈·杜特蒂禁毒運動的數千名受害者提供了自殺戮開始以來一直被剝奪的問責。",
+      "link": "https://www.bbc.com/zhongwen/articles/c9gkln651zlzo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-11-30T00:42:50.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c9gkln651zlzo/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+    },
+    {
+      "title": "菲律賓前總統杜特爾特為何在海牙受審？",
+      "description": "這宗針對現年81歲的杜特爾特的案件，源於他發動的血腥「禁毒戰爭」，該行動導致數千人喪生。他是首位被國際刑事法院起訴的亞洲領導人——如果罪名成立，他將成為首名在該法院被定罪的前國家元首或政府首腦。",
+      "link": "https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-11-30T00:43:34.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1443/live/bea4f470-ea54-11f1-b220-b9f21129b546.jpg"
+    },
     {
       "title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
       "description": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。\n",
@@ -26,28 +42,12 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30a2/live/686207e0-ebe1-11f1-8b3e-2f7fe53d3e04.jpg"
     },
     {
-      "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
-      "description": "由英國和以色列公司組成的合資企業即將開始勘探石油和天然氣，但阿根廷以維護其主權為由試圖阻止該項目。",
-      "link": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-29T04:35:13.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
       "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
       "description": "這12枚在鞋盒中發現的罕見中國銀元，曾被原主人視為「一文不值」。",
       "link": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-11-29T03:22:09.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad#0",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/346a/live/c7ccf1b0-e987-11f1-bc43-953d8962fe8d.jpg"
-    },
-    {
-      "title": "中國崛起的背後：異議人士稱他們的聲音正被淹沒",
-      "description": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-      "link": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-28T06:39:08.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg"
     },
     {
       "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
@@ -82,12 +82,20 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fb4/live/8bdc5170-e985-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "台中市選戰：江啟臣對決何欣純，盧秀燕問鼎總統前哨戰",
-      "description": "台灣選舉傳統中，素有「決戰中台灣」一稱。江啟臣若當選，盧路線將得到選民加持，其在國民黨內的聲望也有望進一步升高。",
-      "link": "https://www.bbc.com/zhongwen/articles/cx053e8yr348o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-27T05:47:37.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cx053e8yr348o/trad#2",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ed63/live/743f96d0-ea25-11f1-a968-f30728b956c0.jpg"
+      "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
+      "description": "由英國和以色列公司組成的合資企業即將開始勘探石油和天然氣，但阿根廷以維護其主權為由試圖阻止該項目。",
+      "link": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-11-29T04:35:13.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad#2",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
+    {
+      "title": "中國崛起的背後：異議人士稱他們的聲音正被淹沒",
+      "description": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
+      "link": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-11-28T06:39:08.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad#2",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg"
     },
     {
       "title": "白紙運動四年之後，上海青年公共空間去哪兒了？",
@@ -136,14 +144,6 @@
       "pubDate": "2026-11-25T11:53:06.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/c6rmgvkp322xo/trad#2",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/73d1/live/fd148350-e825-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "陳吉寧：「清華系」失勢、「上海跳板」失靈與政治局委員落馬",
-      "description": "陳吉寧落馬的時點尤其敏感：距離二十一大換屆不到一年，他本是外界觀察下屆常委佈局的關鍵人物，被查前僅僅六天仍在公開調研。",
-      "link": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-24T14:54:54.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad#2",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d057/live/8d390820-e80d-11f1-ab42-55d8d8278025.jpg"
     },
     {
       "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
@@ -226,6 +226,14 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76fb/live/a102f4a0-cbe9-11f1-ad7b-fd8c269705fe.jpg"
     },
     {
+      "title": "陳吉寧：「清華系」失勢、「上海跳板」失靈與政治局委員落馬",
+      "description": "陳吉寧落馬的時點尤其敏感：距離二十一大換屆不到一年，他本是外界觀察下屆常委佈局的關鍵人物，被查前僅僅六天仍在公開調研。",
+      "link": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-11-24T14:54:54.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad#5",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d057/live/8d390820-e80d-11f1-ab42-55d8d8278025.jpg"
+    },
+    {
       "title": "Anthropic公司或許已解決重大數學難題：黎曼猜想",
       "description": "Anthropic公司或許已解決重大數學難題：黎曼猜想",
       "link": "https://www.bbc.com/zhongwen/articles/cwe85gr487dno/trad?at_medium=RSS&at_campaign=rss",
@@ -248,14 +256,6 @@
       "pubDate": "2026-11-19T12:22:04.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/c38x04eppnpdo/trad#5",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b0f/live/68aa4e30-e40f-11f1-b37c-b3a71d7200af.jpg"
-    },
-    {
-      "title": "高雄選戰「知識藍」對決「新潮流」，國民黨能複製「韓流」嗎？",
-      "description": "柯志恩以「知識藍」的姿態拉攏中間選民，支持度大幅追貼深耕高雄20年的賴瑞隆，選情咬緊。",
-      "link": "https://www.bbc.com/zhongwen/articles/c6n4ex4y9837o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-17T16:25:49.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c6n4ex4y9837o/trad#5",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df33/live/318af0f0-e2a0-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "title": "「台灣乾爹」光環崩塌：黃仁勳事件如何震動產業、政治與社會？",
