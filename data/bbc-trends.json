@@ -1,14 +1,22 @@
 {
-  "updated": "2026-12-06T21:29:05.636Z",
+  "updated": "2026-12-07T02:52:44.745Z",
   "channel": {
     "title": "BBC Chinese",
     "description": "BBC Chinese - BBC News , 中文 - 主頁",
     "link": "https://www.bbc.com/zhongwen/trad",
-    "lastBuildDate": "2026-12-06T21:28:57.000Z",
+    "lastBuildDate": "2026-12-07T02:52:36.000Z",
     "language": "zh-hant",
     "copyright": "英國廣播公司 版權所有 "
   },
   "trends": [
+    {
+      "title": "黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始",
+      "description": "從靠攏特朗普到面對民主黨即將掌控國會的政治新局，美國科技巨頭正重新審視自身策略，準備應對可能接踵而來的國會質詢與調查。",
+      "link": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-07T00:24:29.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
+    },
     {
       "title": "華裔廚師在紐約地鐵遭毆打後身亡  數千民眾遊行悼念",
       "description": "紐約數千人5日走上街頭，悼念遇襲身亡的華裔廚師梁傑財（Liang Jiecai；音譯），並要求當局為其伸張正義、遏制暴力行為。",
@@ -18,20 +26,12 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c9ca/live/193aff10-f13a-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
-      "description": "位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。",
-      "link": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-06T04:21:30.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
-    },
-    {
-      "title": "日本獨自用餐的藝術  為何值得一個人細細品味？",
-      "description": "日本獨自用餐的文化「一人樣」正流行：從一蘭拉麵隔間到壽司吧台，獨自用餐不再尷尬反而是種享受。此外，隨著單人家庭攀升，餐廳逐漸成擁抱獨處的樂園。",
-      "link": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-06T08:38:09.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0386/live/334c4570-f145-11f1-99a1-253766e7ad8b.jpg"
+      "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
+      "description": "美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。",
+      "link": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-07T01:43:48.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png"
     },
     {
       "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
@@ -42,11 +42,19 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg"
     },
     {
+      "title": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
+      "description": "位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。",
+      "link": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-06T04:21:30.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
       "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
       "description": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
       "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-05T00:14:03.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#0",
+      "guid": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg"
     },
     {
@@ -80,14 +88,6 @@
       "pubDate": "2026-12-04T06:53:37.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/406d/live/55a619e0-efa4-11f1-b120-bf9a001014d4.jpg"
-    },
-    {
-      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
-      "description": "黃仁勳歷經了三小時激烈的答問。美國總統特朗普在聽證會期間受訪稱仍然支持黃仁勳，但未來幾天「很容易改變主意」。",
-      "link": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-04T02:35:44.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
@@ -274,6 +274,14 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd11/live/598cb2c0-df65-11f1-b441-2b33b063138f.png"
     },
     {
+      "title": "日本獨自用餐的藝術  為何值得一個人細細品味？",
+      "description": "日本獨自用餐的文化「一人樣」正流行：從一蘭拉麵隔間到壽司吧台，獨自用餐不再尷尬反而是種享受。此外，隨著單人家庭攀升，餐廳逐漸成擁抱獨處的樂園。",
+      "link": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-06T08:38:09.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad#6",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0386/live/334c4570-f145-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
       "title": "不只「一孕傻三年」：懷孕重塑母親大腦，影響延續至產後多年",
       "description": "研究發現懷孕會重塑女性的大腦，這些變化可持續至產後多年，並可能有助母親與孩子建立情感連結。所謂的「一孕傻三年」，或許正是大腦為適應育兒而作出的調整。",
       "link": "https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/trad?at_medium=RSS&at_campaign=rss",
@@ -288,14 +296,6 @@
       "pubDate": "2026-12-02T01:21:19.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad#6",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8906/live/0a7133e0-ecdb-11f1-bea7-dbdff43ac2cf.jpg"
-    },
-    {
-      "title": "獨自上高級餐廳，為何成為「照顧自己」的新潮流？",
-      "description": "在英國，許多人開始獨自上館子用餐，有人說這讓自己感覺更有力量，是一種「照護自己」的行為。",
-      "link": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-30T04:57:26.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad#6",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/73b9/live/3a553890-ec6d-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "title": "避孕藥為何不再是女性的首選",
