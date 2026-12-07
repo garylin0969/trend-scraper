@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T02:52:44.745Z",
+  "updated": "2026-12-07T13:09:05.895Z",
   "channel": {
     "title": "BBC Chinese",
     "description": "BBC Chinese - BBC News , 中文 - 主頁",
     "link": "https://www.bbc.com/zhongwen/trad",
-    "lastBuildDate": "2026-12-07T02:52:36.000Z",
+    "lastBuildDate": "2026-12-07T13:08:56.000Z",
     "language": "zh-hant",
     "copyright": "英國廣播公司 版權所有 "
   },
@@ -18,6 +18,22 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
     },
     {
+      "title": "印度的晶片製造雄心正在起飛 能追上台灣或韓國嗎？",
+      "description": "印度砸千億及高端人才拚晶片自主，工廠動工、補貼加碼，卻仍難追上台積電與三星的技術領先，專家表示。",
+      "link": "https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-07T07:44:12.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg"
+    },
+    {
+      "title": "馬航MH370搜索重啟，家屬表示「仍抱希望」",
+      "description": "馬來西亞航空客機於2014年失蹤，機上239人失聯。馬來西亞交通部證實，今次搜尋行動在南印度洋指定海域進行，預計總搜尋時間合共60天。",
+      "link": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-07T03:16:17.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg"
+    },
+    {
       "title": "華裔廚師在紐約地鐵遭毆打後身亡  數千民眾遊行悼念",
       "description": "紐約數千人5日走上街頭，悼念遇襲身亡的華裔廚師梁傑財（Liang Jiecai；音譯），並要求當局為其伸張正義、遏制暴力行為。",
       "link": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS&at_campaign=rss",
@@ -26,27 +42,43 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c9ca/live/193aff10-f13a-11f1-a094-5fdc692f3e33.jpg"
     },
     {
+      "title": "同一貼文、兩種留言：社群平台如何用AI製造兩套現實",
+      "description": "同一則貼文，你看到支持的意見，他看到攻擊的聲音。社群平台用AI把留言「個人化」，讓兩人看見完全不同的現實，目的就是讓你更想留言或停留更久。",
+      "link": "https://www.bbc.com/zhongwen/articles/cwe9kmxy37x0o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-07T07:34:50.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cwe9kmxy37x0o/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5688/live/5df80030-f1fd-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "2026年遊戲大盤點：爆款、失利與遺珠",
+      "description": "這些遊戲引起了我們的注意，它們也反映了整體電子遊戲業的現況。",
+      "link": "https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-07T08:37:52.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad#1",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
+    },
+    {
+      "title": "伊朗宣布女性可騎摩托車，但須戴頭巾",
+      "description": "伊朗允許女性申請摩托車駕照——但需滿足警方規定的條件，包含披上頭巾才能上路。",
+      "link": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-07T03:44:40.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/trad#1",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg"
+    },
+    {
       "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
       "description": "美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。",
       "link": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-07T01:43:48.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad#0",
+      "guid": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png"
-    },
-    {
-      "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
-      "description": "這兩家公司表示，他們發現了安全系統中的漏洞，並已將此情況揭露給美國國家安全局。",
-      "link": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-06T04:35:43.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg"
     },
     {
       "title": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
       "description": "位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。",
       "link": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-06T04:21:30.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad#0",
+      "guid": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     },
     {
@@ -56,14 +88,6 @@
       "pubDate": "2026-12-05T00:14:03.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg"
-    },
-    {
-      "title": "AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？ ",
-      "description": "數學家與AI合作破解了數學屆中歷史最悠久的難題之一——黎曼猜想，但功勞歸誰呢？",
-      "link": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-06T02:18:53.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg"
     },
     {
       "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
@@ -82,36 +106,12 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
     },
     {
-      "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
-      "description": "黃之鋒上月因「勾結外國勢力危害國家安全」罪被判囚10年，現已就刑期提出上訴。",
-      "link": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-04T06:53:37.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/406d/live/55a619e0-efa4-11f1-b120-bf9a001014d4.jpg"
-    },
-    {
-      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
-      "description": "聯合國氣象及氣候機構表示，今年的厄爾尼諾現象是1950年有紀錄以來最強的一次。",
-      "link": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-04T09:57:17.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg"
-    },
-    {
       "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
       "description": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
       "link": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-03T04:41:13.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg"
-    },
-    {
-      "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
-      "description": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
-      "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-03T09:17:24.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg"
     },
     {
       "title": "黃仁勳在美國聽證會上說了什麼？",
@@ -234,6 +234,14 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/06bc/live/b968be70-df3b-11f1-b441-2b33b063138f.jpg"
     },
     {
+      "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
+      "description": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
+      "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-03T09:17:24.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad#5",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg"
+    },
+    {
       "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
       "description": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。",
       "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
@@ -266,12 +274,12 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7e59/live/86a92b40-d75d-11f1-b441-2b33b063138f.jpg"
     },
     {
-      "title": "美國人如何背棄特朗普——2026中期大選結果覆盤",
-      "description": "九張圖表解釋民主黨在美國中期選舉中的壓倒性勝利，以及這對總統意味著甚麼。",
-      "link": "https://www.bbc.com/zhongwen/resources/idt-eb5702ee-a7ac-4445-8942-456df0e95f0f?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-13T00:00:00.000Z",
-      "guid": "https://www.bbc.com/zhongwen/resources/idt-eb5702ee-a7ac-4445-8942-456df0e95f0f#5",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd11/live/598cb2c0-df65-11f1-b441-2b33b063138f.png"
+      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
+      "description": "聯合國氣象及氣候機構表示，今年的厄爾尼諾現象是1950年有紀錄以來最強的一次。",
+      "link": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-04T09:57:17.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#6",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg"
     },
     {
       "title": "日本獨自用餐的藝術  為何值得一個人細細品味？",
@@ -304,14 +312,6 @@
       "pubDate": "2026-12-01T00:07:48.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad#6",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca2e/live/d1477ea0-ec92-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "小行星撞地球有解嗎？科學家揭示首次行星防禦實驗成果",
-      "description": "四年前，一艘太空船蓄意撞向這顆小行星，使其表面形貌發生巨大變化。",
-      "link": "https://www.bbc.com/zhongwen/articles/crvg238j0g47o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-27T06:16:13.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/crvg238j0g47o/trad#6",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8562/live/1f8d5d00-e8ec-11f1-a094-5fdc692f3e33.jpg"
     }
   ]
 }
