@@ -1,21 +1,37 @@
 {
-  "updated": "2026-12-08T14:14:48.867Z",
+  "updated": "2026-12-09T00:43:02.281Z",
   "channel": {
     "title": "BBC Chinese",
     "description": "BBC Chinese - BBC News , 中文 - 主頁",
     "link": "https://www.bbc.com/zhongwen/trad",
-    "lastBuildDate": "2026-12-08T14:14:46.000Z",
+    "lastBuildDate": "2026-12-09T00:42:59.000Z",
     "language": "zh-hant",
     "copyright": "英國廣播公司 版權所有 "
   },
   "trends": [
     {
+      "title": "AI告訴BBC如何製造並引爆炸彈",
+      "description": "BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。",
+      "link": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-09T00:20:13.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d723/live/54580440-f300-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
       "title": "紐約中國移民廚師梁傑財遇害案，目前已知的細節",
       "description": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。",
       "link": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-08T12:40:46.000Z",
+      "pubDate": "2026-12-08T19:14:29.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad#0",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
+    },
+    {
+      "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
+      "description": "來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。",
+      "link": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-09T00:20:18.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png"
     },
     {
       "title": "「很不好」——Nvidia律師詳述得悉黃仁勳婚外情經過",
@@ -38,7 +54,7 @@
       "description": "沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。",
       "link": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-08T06:22:00.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad#0",
+      "guid": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg"
     },
     {
@@ -46,7 +62,7 @@
       "description": "澳洲警察起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集香港民主活動人士許智峯的個人資料。",
       "link": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-08T07:44:49.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad#0",
+      "guid": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cf4/live/2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg"
     },
     {
@@ -58,7 +74,7 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d9e/live/dbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg"
     },
     {
-      "title": "英國將向烏克蘭提供更多「風暴暗影」導彈",
+      "title": "英國將向烏克蘭提供更多「風暴影」導彈",
       "description": "這是烏克蘭總統澤連斯基首次正式會晤英國威爾斯親王。",
       "link": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-08T03:57:21.000Z",
@@ -96,22 +112,6 @@
       "pubDate": "2026-12-07T07:34:50.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cwe9kmxy37x0o/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5688/live/5df80030-f1fd-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "2026年遊戲大盤點：爆款、失利與遺珠",
-      "description": "這些遊戲引起了我們的注意，它們也反映了整體電子遊戲業的現況。",
-      "link": "https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-07T08:37:52.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
-    },
-    {
-      "title": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
-      "description": "位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。",
-      "link": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-06T04:21:30.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
     },
     {
       "title": "朝鮮統治家族不為人知的秘密",
@@ -194,6 +194,14 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b1f/live/f53bf9d0-dc57-11f1-b441-2b33b063138f.jpg"
     },
     {
+      "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
+      "description": "案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。",
+      "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-04T04:24:57.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad#4",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg"
+    },
+    {
       "title": "宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案",
       "description": "對許多家庭來說，道歉只是「最低消費」，他們仍在等一個完整的答案。BBC中文接觸了多位遇難者家屬，記錄他們怎樣度過這一年。",
       "link": "https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad?at_medium=RSS&at_campaign=rss",
@@ -202,12 +210,12 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56ac/live/daaf9c90-e86c-11f1-a80a-1f378de16ace.jpg"
     },
     {
-      "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
-      "description": "案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。",
-      "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-04T04:24:57.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad#4",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg"
+      "title": "2026年遊戲大盤點：爆款、失利與遺珠",
+      "description": "這些遊戲引起了我們的注意，它們也反映了整體電子遊戲業的現況。",
+      "link": "https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-07T08:37:52.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cqx2ed315z22o/trad#4",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
     },
     {
       "title": "中國提新規 擬限制人類與機器人建立情感關係",
@@ -224,14 +232,6 @@
       "pubDate": "2026-11-26T00:29:38.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad#4",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3706/live/9cf86d60-e7cb-11f1-b4f7-b50a198373f6.jpg"
-    },
-    {
-      "title": "陳吉寧：「清華系」失勢、「上海跳板」失靈與政治局委員落馬",
-      "description": "陳吉寧落馬的時點尤其敏感：距離二十一大換屆不到一年，他本是外界觀察下屆常委佈局的關鍵人物，被查前僅僅六天仍在公開調研。",
-      "link": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-24T14:54:54.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad#4",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d057/live/8d390820-e80d-11f1-ab42-55d8d8278025.jpg"
     },
     {
       "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
