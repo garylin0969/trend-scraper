@@ -1,14 +1,22 @@
 {
-  "updated": "2026-12-09T11:59:51.667Z",
+  "updated": "2026-12-10T02:56:00.848Z",
   "channel": {
     "title": "BBC Chinese",
     "description": "BBC Chinese - BBC News , 中文 - 主頁",
     "link": "https://www.bbc.com/zhongwen/trad",
-    "lastBuildDate": "2026-12-09T11:59:45.000Z",
+    "lastBuildDate": "2026-12-10T02:55:52.000Z",
     "language": "zh-hant",
     "copyright": "英國廣播公司 版權所有 "
   },
   "trends": [
+    {
+      "title": "花23萬元能買一份國企工作？BBC調查中國「鐵飯碗」背後的招聘陷阱",
+      "description": "BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
+      "link": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-10T01:50:58.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg"
+    },
     {
       "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
       "description": "專家判斷，這次任命等於為張國清蓋上了乾淨的「政治印章」：除非他將在「二十一大」進入政治局常委會，否則不會有這樣的安排。他的下一站，可能是常務副總理。",
@@ -26,28 +34,44 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險",
-      "description": "資深醫師警告民眾，勿用AI當醫生或心理師。兩名青少年家屬指控ChatGPT鼓勵危險用藥與自殺念頭，導致兒子死亡，並已對OpenAI提告。",
-      "link": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-09T08:53:14.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"
+      "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
+      "description": "薩蒂表示，當法庭允許一名30多歲的男子辯稱她同意進行性接觸時，法律辜負了她。而政府如今表示，相關法律即將改變。",
+      "link": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-10T01:19:10.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ccb/live/7f339c50-f32e-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片",
-      "description": "新加坡公司超速國際（Megaspeed）因 Nvidia 與黃仁勳的持續醜聞而被推到風口浪尖上。",
-      "link": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-09T03:40:19.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+      "title": "航空旅客管理軟件 Amadeus 故障波及香港日本 影響上萬旅客",
+      "description": "日本多地與香港機場一度無法自動辦理旅客報到（值機），其中單是日本航空公司（JAL）已有過百航班取消，超過1.4萬旅客受影響。",
+      "link": "https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-09T12:10:07.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af0a/live/48a425a0-f3c5-11f1-8195-9b194497d3ab.jpg"
     },
     {
       "title": "二戰以來德國首次選出極右翼州政府",
       "description": "德國薩克森—安哈特州選出極右翼另類選擇黨（AfD）州長，主流政黨防火牆破裂，總理默茨（梅爾茨）警告該國面臨深刻的轉折。",
       "link": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-09T07:57:27.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/trad#0",
+      "guid": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
+    },
+    {
+      "title": "美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片",
+      "description": "新加坡公司超速國際（Megaspeed）因 Nvidia 與黃仁勳的持續醜聞而被推到風口浪尖上。",
+      "link": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-09T03:40:19.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad#1",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+    },
+    {
+      "title": "家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險",
+      "description": "資深醫師警告民眾，勿用AI當醫生或心理師。兩名青少年家屬指控ChatGPT鼓勵危險用藥與自殺念頭，導致兒子死亡，並已對OpenAI提告。",
+      "link": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-09T08:53:14.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad#1",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "title": "AI告訴BBC如何製造並引爆炸彈",
@@ -56,14 +80,6 @@
       "pubDate": "2026-12-09T00:20:13.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d723/live/54580440-f300-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
-      "description": "來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。",
-      "link": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-09T00:20:18.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png"
     },
     {
       "title": "「扶貧中」引爆中國輿論：VOGUE 編輯失言與青年就業焦慮",
@@ -82,14 +98,6 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     },
     {
-      "title": "澳洲華人涉主動替中國國安監視許智峯被捕",
-      "description": "澳洲警察起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集香港民主活動人士許智峯的個人資料。",
-      "link": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-08T07:44:49.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cf4/live/2706deb0-f2da-11f1-8a46-a7ae3d829d66.jpg"
-    },
-    {
       "title": "「很不好」——Nvidia律師詳述得悉黃仁勳婚外情經過",
       "description": "Nvidia 總法律顧問蒂姆·泰特（Tim Teter）在美國國會接受質詢時披露了一系列內情。",
       "link": "https://www.bbc.com/zhongwen/articles/c3dx1pr5vqjxo/trad?at_medium=RSS&at_campaign=rss",
@@ -106,16 +114,8 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "當中國真人短劇遇冷，觀眾自費赴橫店拍戲：「都喜歡演壞人」",
-      "description": "真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。",
-      "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-08T00:39:44.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d9e/live/dbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg"
-    },
-    {
       "title": "專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」",
-      "description": "成蕾一度相信能在體制之內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局拘留並關押三年。",
+      "description": "澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。",
       "link": "https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-09T11:44:27.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad#2",
@@ -194,20 +194,36 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b1f/live/f53bf9d0-dc57-11f1-b441-2b33b063138f.jpg"
     },
     {
+      "title": "香港宏福苑大火一週年：災後餘生，家在何方？",
+      "description": "這場香港數十年以最致命災難奪去168條性命，1984戶失去家園。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡，一切遠遠未及完結。BBC中文紀錄多位難屬如何走過災後一年。",
+      "link": "https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-11-24T23:49:34.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad#4",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0dd6/live/7bfeb2f0-e860-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
+      "description": "來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。",
+      "link": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-09T00:20:18.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad#4",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png"
+    },
+    {
+      "title": "當中國真人短劇遇冷，觀眾自費赴橫店拍戲：「都喜歡演壞人」",
+      "description": "真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。",
+      "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-08T00:39:44.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad#4",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d9e/live/dbc167b0-f1a1-11f1-b840-d5fc1d3f36fd.jpg"
+    },
+    {
       "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
       "description": "案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。",
       "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-04T04:24:57.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad#4",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg"
-    },
-    {
-      "title": "宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案",
-      "description": "對許多家庭來說，道歉只是「最低消費」，他們仍在等一個完整的答案。BBC中文接觸了多位遇難者家屬，記錄他們怎樣度過這一年。",
-      "link": "https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-25T03:21:30.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad#4",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56ac/live/daaf9c90-e86c-11f1-a80a-1f378de16ace.jpg"
     },
     {
       "title": "2026年遊戲大盤點：爆款、失利與遺珠",
@@ -218,22 +234,6 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg"
     },
     {
-      "title": "中國提新規 擬限制人類與機器人建立情感關係",
-      "description": "擬議中的新規旨在防止人們愛上機器人，並限制「過度情感陪伴」。",
-      "link": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-04T03:19:01.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad#4",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
-    },
-    {
-      "title": "白紙運動四年之後，上海青年公共空間去哪兒了？",
-      "description": "白紙運動四年後，BBC中文對話多位上海酒吧、咖啡店老闆和昔日常客、白紙運動親歷者，在他們眼裡，青年空間是如何在四年裡逐漸消失的。",
-      "link": "https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-11-26T00:29:38.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad#4",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3706/live/9cf86d60-e7cb-11f1-b4f7-b50a198373f6.jpg"
-    },
-    {
       "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
       "description": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
       "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
@@ -242,7 +242,7 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg"
     },
     {
-      "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
+      "title": "中國微短劇熱潮下的監管風暴：「霸總」、穿越等套路遭整治",
       "description": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
       "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-03T09:17:24.000Z",
