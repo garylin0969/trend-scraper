@@ -1,53 +1,61 @@
 {
-  "updated": "2026-12-29T02:21:21.468Z",
+  "updated": "2026-12-29T09:59:38.330Z",
   "channel": {
     "title": "BBC Chinese",
     "description": "BBC Chinese - BBC News , 中文 - 主頁",
     "link": "https://www.bbc.com/zhongwen/trad",
-    "lastBuildDate": "2026-12-29T02:21:16.000Z",
+    "lastBuildDate": "2026-12-29T09:59:30.000Z",
     "language": "zh-hant",
     "copyright": "英國廣播公司 版權所有 "
   },
   "trends": [
     {
-      "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
-      "description": "特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。",
-      "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-28T14:43:16.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21ff/live/426e3750-02cc-11f2-abcf-c1c05d62fe1b.jpg"
+      "title": "特朗普選擇有限度空襲古巴，但下一步行動仍不明朗",
+      "description": "美國總統發動此次攻擊的理由，將在未來幾週內受到檢驗。",
+      "link": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T08:16:03.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/54d7/live/71efaf90-02e0-11f2-93fb-ad5532332e86.jpg"
     },
     {
-      "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
-      "description": "在美國總統特朗普曾連續數週預言古巴政權即將垮台之後，華府對哈瓦那一處軍事基地發動了襲擊。我們來聽聽專家們如何解讀此事對古巴有何意味。",
-      "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T00:26:45.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg"
+      "title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+      "description": "特朗普（Donald Trump；川普）表態拒絕簽署國會通過的晶片出口管制法案，卻又不願否決。他強調美中關係與農民利益優先，並把台灣晶片說成「中國（台灣！）製造」。他是否真正在意的是短期貿易成果與稀土槓桿？而台灣是否被當成美中談判的籌碼？",
+      "link": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T05:47:49.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
+    },
+    {
+      "title": "音樂劇《漢密爾頓》中國巡演未獲批，談推翻專制成禁忌？",
+      "description": "百老匯音樂劇《漢密爾頓》原計劃2027年赴中國北京、上海等地巡演，但劇組日前宣佈演出未獲批，香港檔期亦被取消。當局未有告知原因。",
+      "link": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T07:34:51.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e215/live/cf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg"
+    },
+    {
+      "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
+      "description": "一些專家質疑，古巴軍方是否具備對美國本土構成威脅的技術能力。",
+      "link": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T05:23:31.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg"
+    },
+    {
+      "title": "中國越野跑選手因沒有充電線被褫奪100公里賽冠軍頭銜",
+      "description": "陳霖對取消其比賽資格的決定提出異議，稱她已通過比賽期間所有裝備檢查。",
+      "link": "https://www.bbc.com/zhongwen/articles/cq9vvygp8vp9o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T09:09:55.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cq9vvygp8vp9o/trad#0",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a3b7/live/1f153980-0348-11f2-88f8-159a9d36a6f5.png"
     },
     {
       "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
       "description": "這一年，中國未公布舉行大型圍台軍演，但持續透過灰色地帶行動對台施壓。台灣則持續強化防衛準備，並首次實施行動網路降速演練。BBC中文回顧2026年台灣的重要事件與發展。",
       "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-29T00:27:11.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad#0",
+      "guid": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f5f/live/1e4b9a50-ff4a-11f1-8040-bf175cbc456c.jpg"
-    },
-    {
-      "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
-      "description": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
-      "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-28T02:55:28.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
-    },
-    {
-      "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
-      "description": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
-      "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-28T08:43:50.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad#0",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/39bb/live/94e80810-026a-11f2-a480-7960d0b593a5.jpg"
     },
     {
       "title": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
@@ -56,6 +64,38 @@
       "pubDate": "2026-12-28T00:24:56.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e59/live/dbc10ef0-fe99-11f1-a986-a1980be45793.jpg"
+    },
+    {
+      "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
+      "description": "特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。",
+      "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-28T14:43:16.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad#1",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21ff/live/426e3750-02cc-11f2-abcf-c1c05d62fe1b.jpg"
+    },
+    {
+      "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
+      "description": "在美國總統特朗普曾連續數週預言古巴政權即將垮台之後，華府對哈瓦那一處軍事基地發動了襲擊。我們來聽聽專家們如何解讀此事對古巴有何意味。",
+      "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T00:26:45.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad#1",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg"
+    },
+    {
+      "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+      "description": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
+      "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-28T08:43:50.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad#1",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/39bb/live/94e80810-026a-11f2-a480-7960d0b593a5.jpg"
+    },
+    {
+      "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+      "description": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+      "link": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-27T02:05:49.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad#1",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
@@ -72,46 +112,6 @@
       "pubDate": "2026-12-28T08:28:49.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad#1",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯",
-      "description": "烏克蘭領導人表示，該國已達成目標，將國產彈道導彈於年底前投入實戰運用。",
-      "link": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-28T02:59:53.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg"
-    },
-    {
-      "title": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加",
-      "description": "過去 48 小時內，該地區至少有 12 人喪生；專家將降雨量增加歸因於厄爾尼諾現象。",
-      "link": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-28T06:19:55.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
-      "description": "使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？",
-      "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-28T00:25:21.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6974/live/aa0de720-f886-11f1-9640-53a78e398cb4.jpg"
-    },
-    {
-      "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
-      "description": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
-      "link": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T02:05:49.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
-      "description": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
-      "link": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T03:19:38.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad#1",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
     },
     {
       "title": "韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會",
@@ -162,6 +162,14 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
     },
     {
+      "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
+      "description": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
+      "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-28T02:55:28.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad#3",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+    },
+    {
       "title": "美國通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？",
       "description": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
       "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
@@ -186,14 +194,6 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c79/live/d9647400-f938-11f1-a11e-7d1d67700488.jpg"
     },
     {
-      "title": "Nvidia醜聞會否讓競爭對手得利？",
-      "description": "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？",
-      "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-16T00:16:16.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad#3",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg"
-    },
-    {
       "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
       "description": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
       "link": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
@@ -210,20 +210,20 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg"
     },
     {
+      "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
+      "description": "使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？",
+      "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-28T00:25:21.000Z",
+      "guid": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad#4",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6974/live/aa0de720-f886-11f1-9640-53a78e398cb4.jpg"
+    },
+    {
       "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
       "description": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。\n",
       "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-25T02:51:25.000Z",
       "guid": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad#4",
       "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg"
-    },
-    {
-      "title": "新疆 MERS 三病例的未解疑團",
-      "description": "目前尚未發現感染者之間有任何關聯，科學家因此表示，必須謹慎應對這次疫情。",
-      "link": "https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/trad?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-23T05:37:04.000Z",
-      "guid": "https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/trad#4",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg"
     },
     {
       "title": "中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站",
