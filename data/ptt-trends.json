@@ -1,21 +1,31 @@
 {
-  "updated": "2026-12-31T08:34:00.848Z",
+  "updated": "2026-12-31T16:43:28.209Z",
   "total_found": 20,
   "returned_count": 20,
   "articles": [
     {
-      "recommendScore": "399",
-      "recommendCount": "996",
+      "recommendScore": "400",
+      "recommendCount": "1001",
       "title": "[情報] 川普：台灣太遠 美國不會參戰",
       "link": "/bbs/Stock/M.1798671644.A.3E7",
       "author": "onlytfgsu",
       "board": "Stock",
       "publishTime": "2026/12/30 23:00",
-      "imageUrl": "https://cache.pttweb.cc/imgur/qaKngA8/s/ab09ec0a17564dd2f5dc8c423fdc32e0"
+      "imageUrl": "https://cache.pttweb.cc/imgur/NWMJIbj/s/a48104a6e3b475818c15b7c05e78386e"
     },
     {
-      "recommendScore": "232",
-      "recommendCount": "454",
+      "recommendScore": "362",
+      "recommendCount": "646",
+      "title": "[新聞] 快訊／民進黨立委林宜瑾請辭！",
+      "link": "/bbs/Gossiping/M.1798708247.A.D80",
+      "author": "qazxc1156892",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 09:10",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "248",
+      "recommendCount": "481",
       "title": "[新聞]審計部：賴清德興建13萬戶社宅政見、114年僅蓋3千戶、6年來最低",
       "link": "/bbs/Gossiping/M.1798679208.A.2E8",
       "author": "coffee112",
@@ -24,38 +34,18 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "172",
-      "recommendCount": "567",
-      "title": "[問卦]脆悲觀:若真被中國併,寧願和平統一別打仗",
-      "link": "/bbs/Gossiping/M.1798624530.A.739",
-      "author": "yyyyyuuuuu",
+      "recommendScore": "241",
+      "recommendCount": "461",
+      "title": "[新聞] 沈玉琳首談柯文哲案　「我認為證據鏈有欠缺、判決一定要夠完整」",
+      "link": "/bbs/Gossiping/M.1798709136.A.809",
+      "author": "HTC92",
       "board": "Gossiping",
-      "publishTime": "2026/12/30 09:55",
-      "imageUrl": "https://cache.pttweb.cc/imgur/qaKngA8/s/ab09ec0a17564dd2f5dc8c423fdc32e0"
-    },
-    {
-      "recommendScore": "128",
-      "recommendCount": "387",
-      "title": "[問卦] 茶茶開台：我不想當金絲雀 你們沒被包過",
-      "link": "/bbs/Gossiping/M.1798684869.A.1AD",
-      "author": "Irene534",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 02:41",
+      "publishTime": "2026/12/31 09:25",
       "imageUrl": ""
     },
     {
-      "recommendScore": "134",
-      "recommendCount": "702",
-      "title": "[問卦] 航母3艘,核彈600枚,戰機2200架,怎麼贏?",
-      "link": "/bbs/Gossiping/M.1798681048.A.660",
-      "author": "lelena",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 01:37",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "196",
-      "recommendCount": "439",
+      "recommendScore": "246",
+      "recommendCount": "575",
       "title": "[新聞] 台海震撼彈！川普認了「中國若攻台，美軍無能為力」　背後原因曝光",
       "link": "/bbs/Gossiping/M.1798696752.A.AFF",
       "author": "diefishfish",
@@ -64,18 +54,48 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "187",
-      "recommendCount": "400",
-      "title": "[問卦] 沈玉琳怎麼能懂這麼多? 又這麼有種?",
-      "link": "/bbs/Gossiping/M.1798642075.A.82C",
-      "author": "godded",
+      "recommendScore": "217",
+      "recommendCount": "404",
+      "title": "[新聞] 獨／名檢徐名駒出大事！違法開事務所7年狂撈　賭場財報堆成山",
+      "link": "/bbs/Gossiping/M.1798704079.A.789",
+      "author": "st210113",
       "board": "Gossiping",
-      "publishTime": "2026/12/30 14:47",
+      "publishTime": "2026/12/31 08:01",
       "imageUrl": ""
     },
     {
-      "recommendScore": "132",
-      "recommendCount": "287",
+      "recommendScore": "139",
+      "recommendCount": "419",
+      "title": "[問卦] 茶茶開台：我不想當金絲雀 你們沒被包過",
+      "link": "/bbs/Gossiping/M.1798684869.A.1AD",
+      "author": "Irene534",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 02:41",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "150",
+      "recommendCount": "463",
+      "title": "[問卦] 台灣全島總玉碎可以跟阿共耗多久？",
+      "link": "/bbs/Gossiping/M.1798705956.A.258",
+      "author": "zcliu026",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 08:32",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "143",
+      "recommendCount": "724",
+      "title": "[問卦] 航母3艘,核彈600枚,戰機2200架,怎麼贏?",
+      "link": "/bbs/Gossiping/M.1798681048.A.660",
+      "author": "lelena",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 01:37",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "148",
+      "recommendCount": "323",
       "title": "[新聞] 獨／高雄山區成垃圾濫倒天堂 旗山溪洲又見滿坑滿谷廢棄物",
       "link": "/bbs/Gossiping/M.1798689478.A.D11",
       "author": "qqq87112",
@@ -84,28 +104,18 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "106",
-      "recommendCount": "243",
-      "title": "[新聞] 謝金河:台股正在淬礪底部 四萬點以下布局潛力股",
-      "link": "/bbs/Stock/M.1798642643.A.715",
-      "author": "DrowningPool",
-      "board": "Stock",
-      "publishTime": "2026/12/30 14:57",
+      "recommendScore": "143",
+      "recommendCount": "332",
+      "title": "[爆卦] 路易莎餐食用AI圖 脆上爆九月已裁設計部",
+      "link": "/bbs/Gossiping/M.1798699805.A.DC8",
+      "author": "xFANx",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 06:50",
       "imageUrl": ""
     },
     {
-      "recommendScore": "150",
-      "recommendCount": "214",
-      "title": "[花邊] LeBron James42歲生日快樂",
-      "link": "/bbs/NBA/M.1798636598.A.36D",
-      "author": "blackheart33",
-      "board": "NBA",
-      "publishTime": "2026/12/30 13:16",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "162",
-      "recommendCount": "248",
+      "recommendScore": "175",
+      "recommendCount": "265",
       "title": "[BOX ] Rockets 105:106 Warriors",
       "link": "/bbs/NBA/M.1798695053.A.89D",
       "author": "jason911152",
@@ -114,8 +124,38 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "127",
-      "recommendCount": "329",
+      "recommendScore": "88",
+      "recommendCount": "285",
+      "title": "[問卦] 脆感動：小四班上男生100%願意為國而戰！",
+      "link": "/bbs/Gossiping/M.1798693711.A.682",
+      "author": "pigpigcom123",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 05:08",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "197",
+      "recommendCount": "500",
+      "title": "[閒聊] 連路易莎也開始用AI做食物瀏覽圖了..",
+      "link": "/bbs/C_Chat/M.1798701303.A.D71",
+      "author": "lunli924",
+      "board": "C_Chat",
+      "publishTime": "2026/12/31 07:15",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "151",
+      "recommendCount": "516",
+      "title": "[外絮] E.Johnson: LBJ沒成公認GOAT 因勇士招募KD",
+      "link": "/bbs/NBA/M.1798695454.A.381",
+      "author": "usnavyseal",
+      "board": "NBA",
+      "publishTime": "2026/12/31 05:37",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "130",
+      "recommendCount": "333",
       "title": "[問卦] 川普：台灣太遠 美國不會參戰？",
       "link": "/bbs/Gossiping/M.1798671785.A.F8D",
       "author": "onlytfgsu",
@@ -124,28 +164,8 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "92",
-      "recommendCount": "297",
-      "title": "[問卦] 台派：與其開戰 還不如和平統一",
-      "link": "/bbs/Gossiping/M.1798633334.A.657",
-      "author": "oppo5566",
-      "board": "Gossiping",
-      "publishTime": "2026/12/30 12:22",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "117",
-      "recommendCount": "228",
-      "title": "[問卦] 所以數位發展部成立是用來幹嘛的？",
-      "link": "/bbs/Gossiping/M.1798645431.A.8D8",
-      "author": "qoojo2002",
-      "board": "Gossiping",
-      "publishTime": "2026/12/30 15:43",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "108",
-      "recommendCount": "263",
+      "recommendScore": "110",
+      "recommendCount": "272",
       "title": "[新聞] 川普簽署豪豬法案　加速對台軍售流程",
       "link": "/bbs/Stock/M.1798675302.A.13B",
       "author": "wu73",
@@ -154,38 +174,18 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "138",
-      "recommendCount": "301",
-      "title": "[花邊] LeBron：以前隊友吃速食時 我都在吃水果",
-      "link": "/bbs/NBA/M.1798646365.A.16E",
-      "author": "usnavyseal",
-      "board": "NBA",
-      "publishTime": "2026/12/30 15:59",
+      "recommendScore": "919",
+      "recommendCount": "1459",
+      "title": "[討論] [Vtub] Hololive 日間直播單 (1151231)",
+      "link": "/bbs/C_Chat/M.1798671992.A.1E2",
+      "author": "laptic",
+      "board": "C_Chat",
+      "publishTime": "2026/12/30 23:06",
       "imageUrl": ""
     },
     {
-      "recommendScore": "169",
-      "recommendCount": "272",
-      "title": "[情報] Andrew Wiggins認為離開熱火是更好的選擇",
-      "link": "/bbs/NBA/M.1798658641.A.EAD",
-      "author": "surfingbboy",
-      "board": "NBA",
-      "publishTime": "2026/12/30 19:24",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "83",
-      "recommendCount": "277",
-      "title": "[新聞] MyData個資外洩怎補救？ 內政部：可免費變更身分證字號",
-      "link": "/bbs/Gossiping/M.1798641852.A.5E5",
-      "author": "pttjordy",
-      "board": "Gossiping",
-      "publishTime": "2026/12/30 14:44",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "155",
-      "recommendCount": "191",
+      "recommendScore": "162",
+      "recommendCount": "198",
       "title": "[問卦] 墨西哥人在台北實況 （發錢）",
       "link": "/bbs/Gossiping/M.1798676299.A.827",
       "author": "BIA",
@@ -194,14 +194,14 @@
       "imageUrl": "https://cache.pttweb.cc/imgur/NWMJIbj/s/a48104a6e3b475818c15b7c05e78386e"
     },
     {
-      "recommendScore": "902",
-      "recommendCount": "1457",
-      "title": "[討論] [Vtub] Hololive 晚間直播單 (1151230)",
-      "link": "/bbs/C_Chat/M.1798627717.A.DDB",
-      "author": "laptic",
-      "board": "C_Chat",
-      "publishTime": "2026/12/30 10:48",
-      "imageUrl": "https://cache.pttweb.cc/imgur/5NrwcIo/s/f18b4d72d94663b874c17926f7c6f0a3"
+      "recommendScore": "172",
+      "recommendCount": "277",
+      "title": "[情報] Andrew Wiggins認為離開熱火是更好的選擇",
+      "link": "/bbs/NBA/M.1798658641.A.EAD",
+      "author": "surfingbboy",
+      "board": "NBA",
+      "publishTime": "2026/12/30 19:24",
+      "imageUrl": ""
     }
   ]
 }
