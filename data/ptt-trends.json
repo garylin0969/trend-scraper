@@ -1,11 +1,21 @@
 {
-  "updated": "2027-01-01T02:53:40.416Z",
+  "updated": "2027-01-01T10:40:10.143Z",
   "total_found": 20,
   "returned_count": 20,
   "articles": [
     {
-      "recommendScore": "531",
-      "recommendCount": "567",
+      "recommendScore": "748",
+      "recommendCount": "992",
+      "title": "[爆卦] PTT提早開機 發錢 2027P",
+      "link": "/bbs/Gossiping/M.1798783550.A.73C",
+      "author": "ntpcgov",
+      "board": "Gossiping",
+      "publishTime": "2027/01/01 06:05",
+      "imageUrl": "https://cache.pttweb.cc/imgur/SPca8ag/s/bf04f24dcccea1481312ec44086a8c2d"
+    },
+    {
+      "recommendScore": "554",
+      "recommendCount": "598",
       "title": "[問卦] 現在是元旦早上洞六洞洞 醒著的有P幣拿",
       "link": "/bbs/Gossiping/M.1798754518.A.EC3",
       "author": "emuless",
@@ -14,58 +24,18 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "373",
-      "recommendCount": "669",
-      "title": "[新聞] 快訊／民進黨立委林宜瑾請辭！",
-      "link": "/bbs/Gossiping/M.1798708247.A.D80",
-      "author": "qazxc1156892",
+      "recommendScore": "375",
+      "recommendCount": "456",
+      "title": "[爆卦] ＰＴＴ開機了！ 發錢",
+      "link": "/bbs/Gossiping/M.1798782907.A.B71",
+      "author": "la1aco",
       "board": "Gossiping",
-      "publishTime": "2026/12/31 09:10",
+      "publishTime": "2027/01/01 05:55",
       "imageUrl": ""
     },
     {
-      "recommendScore": "261",
-      "recommendCount": "494",
-      "title": "[新聞] 沈玉琳首談柯文哲案　「我認為證據鏈有欠缺、判決一定要夠完整」",
-      "link": "/bbs/Gossiping/M.1798709136.A.809",
-      "author": "HTC92",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 09:25",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "248",
-      "recommendCount": "580",
-      "title": "[新聞] 台海震撼彈！川普認了「中國若攻台，美軍無能為力」　背後原因曝光",
-      "link": "/bbs/Gossiping/M.1798696752.A.AFF",
-      "author": "diefishfish",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 05:59",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "228",
-      "recommendCount": "423",
-      "title": "[新聞] 獨／名檢徐名駒出大事！違法開事務所7年狂撈　賭場財報堆成山",
-      "link": "/bbs/Gossiping/M.1798704079.A.789",
-      "author": "st210113",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 08:01",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "152",
-      "recommendCount": "483",
-      "title": "[問卦] 台灣全島總玉碎可以跟阿共耗多久？",
-      "link": "/bbs/Gossiping/M.1798705956.A.258",
-      "author": "zcliu026",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 08:32",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "269",
-      "recommendCount": "294",
+      "recommendScore": "301",
+      "recommendCount": "330",
       "title": "[發錢] 邁向2027球季",
       "link": "/bbs/Baseball/M.1798732802.A.72B",
       "author": "chainstay120",
@@ -74,38 +44,18 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "150",
-      "recommendCount": "327",
-      "title": "[新聞] 獨／高雄山區成垃圾濫倒天堂 旗山溪洲又見滿坑滿谷廢棄物",
-      "link": "/bbs/Gossiping/M.1798689478.A.D11",
-      "author": "qqq87112",
+      "recommendScore": "171",
+      "recommendCount": "378",
+      "title": "[新聞] 史上首次 台中醫院元旦寶寶沒有台灣籍",
+      "link": "/bbs/Gossiping/M.1798786221.A.AB7",
+      "author": "tsengcc",
       "board": "Gossiping",
-      "publishTime": "2026/12/31 03:57",
+      "publishTime": "2027/01/01 06:50",
       "imageUrl": ""
     },
     {
-      "recommendScore": "199",
-      "recommendCount": "242",
-      "title": "[新聞]快訊／周子瑜元旦發文「正式solo活動(發錢",
-      "link": "/bbs/Gossiping/M.1798736505.A.D11",
-      "author": "XDGEE",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 17:01",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "147",
-      "recommendCount": "339",
-      "title": "[爆卦] 路易莎餐食用AI圖 脆上爆九月已裁設計部",
-      "link": "/bbs/Gossiping/M.1798699805.A.DC8",
-      "author": "xFANx",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 06:50",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "211",
-      "recommendCount": "240",
+      "recommendScore": "246",
+      "recommendCount": "283",
       "title": "[閒聊] 恭喜子瑜離開JYP！ (發錢)",
       "link": "/bbs/KoreaStar/M.1798735844.A.23F",
       "author": "XDGEE",
@@ -114,8 +64,38 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "186",
-      "recommendCount": "234",
+      "recommendScore": "212",
+      "recommendCount": "264",
+      "title": "[新聞]快訊／周子瑜元旦發文「正式solo活動(發錢",
+      "link": "/bbs/Gossiping/M.1798736505.A.D11",
+      "author": "XDGEE",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 17:01",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "197",
+      "recommendCount": "392",
+      "title": "[情報] DeMar DeRozan 想要加入具爭冠競爭力球隊",
+      "link": "/bbs/NBA/M.1798770986.A.19D",
+      "author": "thnlkj0665",
+      "board": "NBA",
+      "publishTime": "2027/01/01 02:36",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "80",
+      "recommendCount": "481",
+      "title": "[問卦] AI是不是有點屌虐醫師了",
+      "link": "/bbs/Gossiping/M.1798757587.A.862",
+      "author": "ll6a",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 22:53",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "189",
+      "recommendCount": "237",
       "title": "[爆卦] 2027 頭香 !!!  ~(─╴╴─)╮ ▃▇",
       "link": "/bbs/Gossiping/M.1798732802.A.136",
       "author": "EVEA",
@@ -124,48 +104,8 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "176",
-      "recommendCount": "266",
-      "title": "[BOX ] Rockets 105:106 Warriors",
-      "link": "/bbs/NBA/M.1798695053.A.89D",
-      "author": "jason911152",
-      "board": "NBA",
-      "publishTime": "2026/12/31 05:30",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "91",
-      "recommendCount": "289",
-      "title": "[問卦] 脆感動：小四班上男生100%願意為國而戰！",
-      "link": "/bbs/Gossiping/M.1798693711.A.682",
-      "author": "pigpigcom123",
-      "board": "Gossiping",
-      "publishTime": "2026/12/31 05:08",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "199",
-      "recommendCount": "504",
-      "title": "[閒聊] 連路易莎也開始用AI做食物瀏覽圖了..",
-      "link": "/bbs/C_Chat/M.1798701303.A.D71",
-      "author": "lunli924",
-      "board": "C_Chat",
-      "publishTime": "2026/12/31 07:15",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "154",
-      "recommendCount": "530",
-      "title": "[外絮] E.Johnson: LBJ沒成公認GOAT 因勇士招募KD",
-      "link": "/bbs/NBA/M.1798695454.A.381",
-      "author": "usnavyseal",
-      "board": "NBA",
-      "publishTime": "2026/12/31 05:37",
-      "imageUrl": ""
-    },
-    {
-      "recommendScore": "150",
-      "recommendCount": "291",
+      "recommendScore": "157",
+      "recommendCount": "322",
       "title": "[問卦] 習大大對台灣好溫柔喔",
       "link": "/bbs/Gossiping/M.1798720844.A.0F2",
       "author": "Tanjiro",
@@ -174,23 +114,23 @@
       "imageUrl": ""
     },
     {
-      "recommendScore": "70",
-      "recommendCount": "237",
-      "title": "[問卦] 哇靠  茶茶發瘋了 直播秀出割腕照片",
-      "link": "/bbs/Gossiping/M.1798691797.A.E10",
-      "author": "Crystal0322",
+      "recommendScore": "180",
+      "recommendCount": "228",
+      "title": "[問卦] 11點關機就要來了 大家要去哪裡避難",
+      "link": "/bbs/Gossiping/M.1798772411.A.909",
+      "author": "ubcs",
       "board": "Gossiping",
-      "publishTime": "2026/12/31 04:36",
-      "imageUrl": ""
+      "publishTime": "2027/01/01 03:00",
+      "imageUrl": "https://cache.pttweb.cc/imgur/SPca8ag/s/bf04f24dcccea1481312ec44086a8c2d"
     },
     {
-      "recommendScore": "96",
-      "recommendCount": "329",
-      "title": "[討論] 王淺秋：劉方慈長得漂亮就可以選立委嗎？",
-      "link": "/bbs/HatePolitics/M.1798689676.A.546",
-      "author": "luke7212",
-      "board": "HatePolitics",
-      "publishTime": "2026/12/31 04:01",
+      "recommendScore": "169",
+      "recommendCount": "255",
+      "title": "[問卦] 盧廣仲是不是強的太誇張",
+      "link": "/bbs/Gossiping/M.1798735438.A.A35",
+      "author": "myfore1324",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 16:43",
       "imageUrl": ""
     },
     {
@@ -201,6 +141,66 @@
       "author": "live5566",
       "board": "Gossiping",
       "publishTime": "2026/12/31 11:46",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "160",
+      "recommendCount": "166",
+      "title": "[問卦] 小黑生八隻小狗第57天 小黃老黃（發錢",
+      "link": "/bbs/Gossiping/M.1798728336.A.C89",
+      "author": "BIA",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 14:45",
+      "imageUrl": "https://cache.pttweb.cc/imgur/zsmpUlG/s/533d1bb4440e09d0112b881df5b09f91"
+    },
+    {
+      "recommendScore": "90",
+      "recommendCount": "207",
+      "title": "[新聞] 倒地還被瘋狂補刀！嘉義男遭擄殺棄屍高雄山溝　警逮3嫌2未成年",
+      "link": "/bbs/Gossiping/M.1798714701.A.518",
+      "author": "happyyolk",
+      "board": "Gossiping",
+      "publishTime": "2026/12/31 10:58",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "76",
+      "recommendCount": "473",
+      "title": "[問卦] 為啥有人覺得台灣面對共襲守得住？",
+      "link": "/bbs/Gossiping/M.1798787659.A.05A",
+      "author": "c24253994",
+      "board": "Gossiping",
+      "publishTime": "2027/01/01 07:14",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "110",
+      "recommendCount": "165",
+      "title": "[問卦] (發錢) 一個人烤肉 (附貓咪圖)",
+      "link": "/bbs/Gossiping/M.1798773127.A.905",
+      "author": "harrybbs",
+      "board": "Gossiping",
+      "publishTime": "2027/01/01 03:12",
+      "imageUrl": "https://cache.pttweb.cc/imgur/32xzf7n/s/29433e556233478e2aaaf92007766d06"
+    },
+    {
+      "recommendScore": "74",
+      "recommendCount": "181",
+      "title": "[新聞] 內政部官網搞烏龍！ 民眾黨公職黨籍竟成「中國民眾黨」",
+      "link": "/bbs/Gossiping/M.1798782692.A.AA5",
+      "author": "a96385245",
+      "board": "Gossiping",
+      "publishTime": "2027/01/01 05:51",
+      "imageUrl": ""
+    },
+    {
+      "recommendScore": "63",
+      "recommendCount": "194",
+      "title": "[新聞]賈永婕邀蔣萬安參加101活動遭罵沒禮貌 經紀人轟：什麼是「你的台北市」",
+      "link": "/bbs/Gossiping/M.1798783986.A.384",
+      "author": "abianisbitch",
+      "board": "Gossiping",
+      "publishTime": "2027/01/01 06:13",
       "imageUrl": ""
     }
   ]
